@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psychology – Learning Theories Study Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #fdf6ec;
+    --warm-white: #fffbf5;
+    --amber: #d4853a;
+    --amber-light: #f0a84e;
+    --amber-dark: #a85e1a;
+    --brown: #5c3a1e;
+    --tan: #c9a87c;
+    --blush: #e8c9a0;
+    --sage: #7a9e7e;
+    --dusty-rose: #c9836b;
+    --sky: #7da5c0;
+    --text: #3a2a1a;
+    --text-light: #6b4e2e;
+    --border: #d9c4a5;
+    --shadow: rgba(92, 58, 30, 0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* Decorative background */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(ellipse at 10% 10%, rgba(212,133,58,0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 90% 80%, rgba(122,158,126,0.07) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 50%, rgba(201,168,124,0.05) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.5rem 4rem;
+    position: relative;
+    z-index: 1;
+  }
+
+  /* HEADER */
+  header {
+    text-align: center;
+    padding: 3.5rem 2rem 2.5rem;
+    border-bottom: 2px solid var(--blush);
+    margin-bottom: 2.5rem;
+    position: relative;
+  }
+  header::after {
+    content: '✦  ✦  ✦';
+    display: block;
+    color: var(--amber);
+    font-size: 0.75rem;
+    letter-spacing: 0.5em;
+    margin-top: 1.2rem;
+  }
+
+  .subject-tag {
+    display: inline-block;
+    background: var(--amber);
+    color: #fff;
+    font-family: 'Lora', serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.3em 1.1em;
+    border-radius: 20px;
+    margin-bottom: 1rem;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    font-weight: 700;
+    color: var(--brown);
+    line-height: 1.15;
+    margin-bottom: 0.6rem;
+  }
+
+  .subtitle {
+    color: var(--text-light);
+    font-style: italic;
+    font-size: 1rem;
+  }
+
+  /* NAV */
+  nav {
+    background: var(--warm-white);
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 1.4rem 1.8rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 4px 20px var(--shadow);
+  }
+
+  nav h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: var(--amber-dark);
+    margin-bottom: 0.9rem;
+    letter-spacing: 0.05em;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  nav ul li a {
+    display: inline-block;
+    padding: 0.35em 0.9em;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    color: var(--brown);
+    text-decoration: none;
+    font-size: 0.83rem;
+    transition: all 0.2s;
+    background: var(--cream);
+  }
+  nav ul li a:hover {
+    background: var(--amber);
+    color: #fff;
+    border-color: var(--amber);
+    transform: translateY(-1px);
+  }
+
+  /* SECTION CARDS */
+  .section-card {
+    background: var(--warm-white);
+    border: 1.5px solid var(--border);
+    border-radius: 18px;
+    padding: 2rem 2.2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 24px var(--shadow);
+    animation: fadeUp 0.5s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1.4rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1.5px solid var(--blush);
+  }
+
+  .section-icon {
+    width: 38px; height: 38px;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+
+  .icon-amber  { background: #fde8cc; }
+  .icon-sage   { background: #d4e9d6; }
+  .icon-sky    { background: #cde2f0; }
+  .icon-rose   { background: #f0d4cc; }
+
+  h2.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.45rem;
+    color: var(--brown);
+    font-weight: 700;
+  }
+
+  h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--amber-dark);
+    margin: 1.2rem 0 0.5rem;
+  }
+
+  h4 {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--brown);
+    margin: 0.8rem 0 0.3rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  p { margin-bottom: 0.6rem; font-size: 0.93rem; }
+
+  ul.notes {
+    list-style: none;
+    padding-left: 0.2rem;
+  }
+  ul.notes li {
+    padding: 0.25rem 0 0.25rem 1.3rem;
+    position: relative;
+    font-size: 0.91rem;
+    color: var(--text-light);
+  }
+  ul.notes li::before {
+    content: '•';
+    position: absolute; left: 0;
+    color: var(--amber);
+    font-weight: bold;
+  }
+
+  /* DEFINITION BOX */
+  .def-box {
+    background: linear-gradient(135deg, #fef4e5, #fdf0dc);
+    border-left: 4px solid var(--amber);
+    border-radius: 0 10px 10px 0;
+    padding: 0.9rem 1.2rem;
+    margin: 0.8rem 0 1rem;
+    font-style: italic;
+    color: var(--text);
+    font-size: 0.91rem;
+  }
+
+  /* DIAGRAM / FLOW */
+  .flow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+    justify-content: center;
+  }
+
+  .flow-box {
+    background: var(--cream);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 0.55rem 1rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--brown);
+    text-align: center;
+    min-width: 100px;
+    line-height: 1.3;
+  }
+  .flow-box.highlight {
+    background: var(--amber);
+    color: #fff;
+    border-color: var(--amber);
+  }
+  .flow-box.green {
+    background: #d4e9d6;
+    border-color: var(--sage);
+    color: #2e5e32;
+  }
+  .flow-box.red {
+    background: #f0d4cc;
+    border-color: var(--dusty-rose);
+    color: #7a2e1e;
+  }
+
+  .arrow {
+    font-size: 1.3rem;
+    color: var(--tan);
+    line-height: 1;
+  }
+
+  /* GRID */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 0.8rem 0;
+  }
+  @media (max-width: 580px) { .two-col { grid-template-columns: 1fr; } }
+
+  .mini-card {
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    background: var(--cream);
+    font-size: 0.88rem;
+  }
+  .mini-card .label {
+    font-weight: 600;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.35rem;
+  }
+  .label-green { color: var(--sage); }
+  .label-red   { color: var(--dusty-rose); }
+  .label-blue  { color: var(--sky); }
+  .label-amber { color: var(--amber); }
+
+  /* STUDY TABLE */
+  .study-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.86rem;
+    margin: 0.8rem 0;
+  }
+  .study-table th {
+    background: var(--blush);
+    color: var(--brown);
+    padding: 0.6rem 0.9rem;
+    text-align: left;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    border-bottom: 2px solid var(--border);
+  }
+  .study-table td {
+    padding: 0.55rem 0.9rem;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    color: var(--text-light);
+  }
+  .study-table tr:last-child td { border-bottom: none; }
+  .study-table tr:hover td { background: #fdf0dc; }
+
+  /* STAGE BOXES */
+  .stages {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin: 0.8rem 0;
+  }
+  .stage {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    background: var(--cream);
+    font-size: 0.89rem;
+  }
+  .stage-num {
+    width: 26px; height: 26px;
+    background: var(--amber);
+    color: #fff;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.78rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .stage strong { display: block; color: var(--brown); margin-bottom: 0.15rem; }
+
+  /* ABC BOX */
+  .abc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.8rem;
+    margin: 1rem 0;
+  }
+  @media (max-width: 480px) { .abc-grid { grid-template-columns: 1fr; } }
+  .abc-item {
+    text-align: center;
+    padding: 1rem 0.8rem;
+    border-radius: 14px;
+    border: 1.5px solid var(--border);
+  }
+  .abc-letter {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .abc-word { font-weight: 600; font-size: 0.88rem; margin-bottom: 0.3rem; }
+  .abc-desc { font-size: 0.78rem; color: var(--text-light); font-style: italic; }
+  .abc-a { background: #fef4e5; }
+  .abc-b { background: #fde8cc; }
+  .abc-c { background: #fdd9a5; }
+
+  /* STUDY CARD */
+  .study-study {
+    background: linear-gradient(135deg, #fef9f0, #fdf3e3);
+    border: 1.5px solid var(--blush);
+    border-radius: 14px;
+    padding: 1.1rem 1.3rem;
+    margin: 0.8rem 0;
+  }
+  .study-study .study-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.05rem;
+    color: var(--amber-dark);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+  }
+
+  /* REINF SCHEDULE TABLE */
+  .schedule-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+    margin: 0.8rem 0;
+  }
+  @media (max-width: 480px) { .schedule-grid { grid-template-columns: 1fr; } }
+
+  .sched-card {
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    padding: 0.9rem 1rem;
+    background: var(--cream);
+    font-size: 0.86rem;
+  }
+  .sched-card .sched-title {
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    margin-bottom: 0.4rem;
+    color: var(--amber-dark);
+  }
+
+  /* SLT STEPS */
+  .slt-steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+    margin: 1rem 0;
+  }
+  @media (max-width: 480px) { .slt-steps { grid-template-columns: 1fr; } }
+  .slt-step {
+    background: var(--cream);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    display: flex; gap: 0.7rem; align-items: flex-start;
+  }
+  .slt-icon {
+    font-size: 1.4rem; line-height: 1; flex-shrink: 0;
+  }
+  .slt-step strong { display: block; font-size: 0.88rem; color: var(--brown); margin-bottom: 0.15rem; }
+  .slt-step span { font-size: 0.82rem; color: var(--text-light); }
+
+  /* STRENGTHS / LIMITATIONS */
+  .sl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin: 0.8rem 0; }
+  @media (max-width: 480px) { .sl-grid { grid-template-columns: 1fr; } }
+  .sl-box { border-radius: 12px; padding: 0.9rem 1rem; }
+  .sl-box.strength { background: #e8f4e9; border: 1.5px solid #a8d4ab; }
+  .sl-box.limitation { background: #f9eaea; border: 1.5px solid #e0a8a8; }
+  .sl-box .sl-label { font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 0.4rem; }
+  .sl-box.strength .sl-label { color: #3a7a3e; }
+  .sl-box.limitation .sl-label { color: #8a2e2e; }
+  .sl-box ul { list-style: none; }
+  .sl-box ul li { font-size: 0.84rem; padding: 0.2rem 0 0.2rem 1.1rem; position: relative; }
+  .sl-box.strength ul li::before { content: '✓'; position: absolute; left: 0; color: #3a7a3e; font-weight: bold; }
+  .sl-box.limitation ul li::before { content: '✗'; position: absolute; left: 0; color: #8a2e2e; font-weight: bold; }
+
+  /* APPLICATION BOXES */
+  .app-box {
+    background: linear-gradient(135deg, #cde2f0, #e8f4fb);
+    border: 1.5px solid #a0c8e0;
+    border-radius: 14px;
+    padding: 1.2rem 1.4rem;
+    margin: 0.8rem 0;
+  }
+  .app-box h3 { color: #1a5a7a; margin-top: 0; }
+
+  /* KEY TERMS */
+  .key-terms {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 0.7rem;
+    margin: 0.8rem 0;
+  }
+  .term {
+    background: var(--cream);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 0.7rem 0.9rem;
+  }
+  .term .t-name { font-weight: 600; font-size: 0.84rem; color: var(--amber-dark); margin-bottom: 0.25rem; }
+  .term .t-def  { font-size: 0.78rem; color: var(--text-light); }
+
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 2rem;
+    color: var(--tan);
+    font-size: 0.8rem;
+    border-top: 1px solid var(--blush);
+    margin-top: 2rem;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="subject-tag">Psychology</div>
+    <h1>Learning Theories</h1>
+    <p class="subtitle">Classical Conditioning · Operant Conditioning · Social Learning Theory</p>
+  </header>
+
+  <nav>
+    <h2>📖 Contents</h2>
+    <ul>
+      <li><a href="#learning">What is Learning?</a></li>
+      <li><a href="#classical">Classical Conditioning</a></li>
+      <li><a href="#pavlov">Pavlov's Dogs</a></li>
+      <li><a href="#albert">Little Albert</a></li>
+      <li><a href="#operant">Operant Conditioning</a></li>
+      <li><a href="#thorndike">Thorndike (1898)</a></li>
+      <li><a href="#skinner">Skinner Box</a></li>
+      <li><a href="#slt">Social Learning Theory</a></li>
+      <li><a href="#bobo">Bobo Doll Study</a></li>
+      <li><a href="#applications">Applications</a></li>
+      <li><a href="#keyterms">Key Terms</a></li>
+    </ul>
+  </nav>
+
+  <!-- WHAT IS LEARNING -->
+  <div class="section-card" id="learning">
+    <div class="section-header">
+      <div class="section-icon icon-amber">📚</div>
+      <h2 class="section-title">What is Learning?</h2>
+    </div>
+    <div class="def-box">
+      A <strong>relatively permanent change in behaviour</strong> due to experience. Unlike temporary changes (e.g. from fatigue or drugs), learning produces lasting behavioural shifts.
+    </div>
+    <p>Learning is studied through three major approaches covered in this guide:</p>
+    <div class="flow" style="margin-top:1rem;">
+      <div class="flow-box highlight">Classical<br>Conditioning</div>
+      <div class="arrow">→</div>
+      <div class="flow-box highlight">Operant<br>Conditioning</div>
+      <div class="arrow">→</div>
+      <div class="flow-box highlight">Social Learning<br>Theory</div>
+    </div>
+  </div>
+
+  <!-- CLASSICAL CONDITIONING -->
+  <div class="section-card" id="classical">
+    <div class="section-header">
+      <div class="section-icon icon-amber">🔔</div>
+      <h2 class="section-title">Classical Conditioning</h2>
+    </div>
+    <div class="def-box">
+      A process of learning in which a <strong>neutral stimulus</strong> becomes associated with an <strong>unconditioned stimulus</strong> to produce a <strong>conditioned response</strong>. It involves reflex (automatic, involuntary) responses.
+    </div>
+
+    <h3>The Three Phases</h3>
+
+    <div class="stages">
+      <div class="stage">
+        <div class="stage-num">1</div>
+        <div>
+          <strong>Before Conditioning</strong>
+          <ul class="notes">
+            <li><b>Unconditioned Stimulus (UCS)</b> — produces a response naturally (e.g. food)</li>
+            <li><b>Unconditioned Response (UCR)</b> — automatic reflex (e.g. salivation)</li>
+            <li><b>Neutral Stimulus (NS)</b> — doesn't initially produce the response (e.g. bell)</li>
+          </ul>
+          <div class="flow" style="margin-top:0.6rem; justify-content:flex-start;">
+            <div class="flow-box" style="min-width:70px;">UCS</div>
+            <div class="arrow">→</div>
+            <div class="flow-box green">UCR</div>
+            &nbsp;&nbsp;
+            <div class="flow-box" style="min-width:70px;">NS</div>
+            <div class="arrow">→</div>
+            <div class="flow-box red">No Response</div>
+          </div>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">2</div>
+        <div>
+          <strong>During Conditioning</strong>
+          <ul class="notes">
+            <li>Neutral Stimulus is <b>paired with the UCS repeatedly</b></li>
+          </ul>
+          <div class="flow" style="margin-top:0.6rem; justify-content:flex-start;">
+            <div class="flow-box" style="min-width:70px;">NS</div>
+            <div class="arrow">+</div>
+            <div class="flow-box" style="min-width:70px;">UCS</div>
+            <div class="arrow">→</div>
+            <div class="flow-box green">UCR</div>
+          </div>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">3</div>
+        <div>
+          <strong>After Conditioning</strong>
+          <ul class="notes">
+            <li><b>Conditioned Stimulus (CS)</b> — previously neutral, now triggers a response</li>
+            <li><b>Conditioned Response (CR)</b> — the learned response (similar to UCR)</li>
+          </ul>
+          <div class="flow" style="margin-top:0.6rem; justify-content:flex-start;">
+            <div class="flow-box highlight" style="min-width:70px;">CS</div>
+            <div class="arrow">→</div>
+            <div class="flow-box green">CR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3>Key Principles</h3>
+    <div class="two-col">
+      <div class="mini-card">
+        <div class="label label-amber">Acquisition</div>
+        The gradual development of the conditioned response through repeated pairing of NS and UCS.
+      </div>
+      <div class="mini-card">
+        <div class="label label-amber">Stimulus Generalisation</div>
+        Responding to stimuli <em>similar</em> to the CS — e.g. fearing all dogs after being bitten by one.
+      </div>
+      <div class="mini-card">
+        <div class="label label-amber">Discrimination</div>
+        Learning to respond to the CS but <em>not</em> to similar stimuli — distinguishing specific triggers.
+      </div>
+      <div class="mini-card">
+        <div class="label label-amber">Extinction</div>
+        The CR weakens and disappears when the CS is repeatedly presented without the UCS.
+      </div>
+      <div class="mini-card">
+        <div class="label label-amber">Spontaneous Recovery</div>
+        An extinguished CR reappears after a rest period, even without re-conditioning.
+      </div>
+    </div>
+  </div>
+
+  <!-- PAVLOV'S DOGS -->
+  <div class="section-card" id="pavlov">
+    <div class="section-header">
+      <div class="section-icon icon-amber">🐕</div>
+      <h2 class="section-title">Pavlov's Dogs (1902)</h2>
+    </div>
+    <div class="study-study">
+      <div class="study-name">Study Details</div>
+      <table class="study-table">
+        <tr><th>Aim</th><td>To investigate whether a neutral stimulus could be conditioned to produce a reflex response</td></tr>
+        <tr><th>IV</th><td>Presentation of stimuli</td></tr>
+        <tr><th>DV</th><td>Amount of saliva produced</td></tr>
+        <tr><th>Participants</th><td>Dogs in harnesses with devices collecting saliva</td></tr>
+        <tr><th>Setting</th><td>Controlled laboratory — allows cause-and-effect conclusions; objective measurement</td></tr>
+      </table>
+    </div>
+
+    <h3>Procedure Stages</h3>
+    <div class="stages">
+      <div class="stage">
+        <div class="stage-num">1</div>
+        <div><strong>Stage 1 – Baseline</strong> Food presented → salivation. Bell rings → no response.</div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">2</div>
+        <div><strong>Stage 2 – Conditioning</strong> Bell rings AND food presented together → salivation noted.</div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">3</div>
+        <div><strong>Stage 3 – Conditioned Response</strong> Bell rings alone → salivation noted.</div>
+      </div>
+    </div>
+
+    <h3>Key Findings</h3>
+    <ul class="notes">
+      <li>Dogs associated the bell with food</li>
+      <li>Neutral stimulus became the conditioned stimulus</li>
+      <li>Demonstrated learning through association</li>
+      <li>Also demonstrated: <b>Acquisition</b>, <b>Generalisation</b>, and <b>Extinction</b></li>
+    </ul>
+
+    <div class="sl-grid" style="margin-top:1rem;">
+      <div class="sl-box strength">
+        <div class="sl-label">Contributions</div>
+        <ul>
+          <li>Provided scientific evidence for learning</li>
+          <li>Foundation for further research</li>
+          <li>High internal validity (controlled lab)</li>
+        </ul>
+      </div>
+      <div class="sl-box limitation">
+        <div class="sl-label">Limitations</div>
+        <ul>
+          <li>Low generalisability (animals only)</li>
+          <li>Ethical considerations of animal welfare</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- LITTLE ALBERT -->
+  <div class="section-card" id="albert">
+    <div class="section-header">
+      <div class="section-icon icon-rose">👶</div>
+      <h2 class="section-title">Little Albert (Watson & Rayner, 1920)</h2>
+    </div>
+    <div class="study-study">
+      <div class="study-name">Study Details</div>
+      <table class="study-table">
+        <tr><th>Aim</th><td>To determine whether a fear response can be conditioned in humans and generalised to a similar stimulus</td></tr>
+        <tr><th>Participant</th><td>9-month-old infant (Little Albert)</td></tr>
+        <tr><th>Design</th><td>Controlled laboratory experiment</td></tr>
+        <tr><th>IV</th><td>Pairing rat + loud noise</td></tr>
+        <tr><th>DV</th><td>Fear response (crying)</td></tr>
+      </table>
+    </div>
+
+    <h3>Procedure</h3>
+    <p>Little Albert was playing on a mat.</p>
+    <div class="stages">
+      <div class="stage">
+        <div class="stage-num">1</div>
+        <div><strong>Before Conditioning</strong> — White rat presented: child showed no fear.</div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">2</div>
+        <div><strong>During Conditioning</strong> — Loud noise created whenever rat presented → child crying with fear.</div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">3</div>
+        <div><strong>After Conditioning</strong> — White rat presented alone → child cried with fear. Fear also generalised to similar white/fluffy objects (a rabbit, cotton wool, Santa's beard).</div>
+      </div>
+    </div>
+
+    <h3>Key Findings</h3>
+    <ul class="notes">
+      <li>Fear can be learned through classical conditioning</li>
+      <li>Emotional responses can be conditioned</li>
+      <li>Generalisation occurs in humans</li>
+    </ul>
+
+    <div class="sl-grid" style="margin-top:1rem;">
+      <div class="sl-box strength">
+        <div class="sl-label">Contributions</div>
+        <ul>
+          <li>Showed classical conditioning applies to humans</li>
+          <li>Influenced treatment of phobias</li>
+        </ul>
+      </div>
+      <div class="sl-box limitation">
+        <div class="sl-label">Limitations</div>
+        <ul>
+          <li>Low generalisability (one participant)</li>
+          <li>Ethical concerns — psychological harm, no debriefing</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- OPERANT CONDITIONING -->
+  <div class="section-card" id="operant">
+    <div class="section-header">
+      <div class="section-icon icon-sage">⚙️</div>
+      <h2 class="section-title">Operant Conditioning</h2>
+    </div>
+    <div class="def-box">
+      A form of learning in which <strong>behaviour is shaped by consequences</strong> (reinforcement or punishment). Unlike classical conditioning, this involves voluntary, goal-directed behaviours.
+    </div>
+    <ul class="notes">
+      <li>Behaviour followed by reinforcement → <b>increases</b> behaviour</li>
+      <li>Behaviour followed by punishment → <b>decreases</b> behaviour</li>
+    </ul>
+
+    <h3>The ABC Model (Three-Stage Model)</h3>
+    <div class="abc-grid">
+      <div class="abc-item abc-a">
+        <div class="abc-letter" style="color:var(--amber-dark);">A</div>
+        <div class="abc-word">Antecedent</div>
+        <div class="abc-desc">What happens <em>before</em> the behaviour — the trigger or context</div>
+      </div>
+      <div class="abc-item abc-b">
+        <div class="abc-letter" style="color:var(--dusty-rose);">B</div>
+        <div class="abc-word">Behaviour</div>
+        <div class="abc-desc">The action performed by the individual</div>
+      </div>
+      <div class="abc-item abc-c">
+        <div class="abc-letter" style="color:var(--brown);">C</div>
+        <div class="abc-word">Consequence</div>
+        <div class="abc-desc">What happens <em>after</em> — reinforcement or punishment</div>
+      </div>
+    </div>
+
+    <h3>Reinforcement</h3>
+    <div class="def-box" style="border-left-color:var(--sage);">
+      A consequence that <strong>increases</strong> the likelihood of a behaviour being repeated.
+    </div>
+    <div class="two-col">
+      <div class="mini-card">
+        <div class="label label-green">Positive Reinforcement</div>
+        <strong>Adding</strong> a pleasant stimulus to increase behaviour.
+        <br><span style="font-size:0.8rem; color:var(--text-light);">Example: Giving a child a sticker for good work ✓</span>
+      </div>
+      <div class="mini-card">
+        <div class="label label-green">Negative Reinforcement</div>
+        <strong>Removing</strong> something unpleasant to increase behaviour.
+        <br><span style="font-size:0.8rem; color:var(--text-light);">Example: Turning off an alarm after getting up ✓</span>
+      </div>
+    </div>
+
+    <h3>Punishment</h3>
+    <div class="def-box" style="border-left-color:var(--dusty-rose);">
+      A consequence that <strong>decreases</strong> the likelihood of a behaviour being repeated.
+    </div>
+    <div class="two-col">
+      <div class="mini-card">
+        <div class="label label-red">Positive Punishment</div>
+        <strong>Adding</strong> an unpleasant stimulus to decrease behaviour.
+        <br><span style="font-size:0.8rem; color:var(--text-light);">Example: Giving a detention for bad behaviour ✗</span>
+      </div>
+      <div class="mini-card">
+        <div class="label label-red">Negative Punishment</div>
+        <strong>Removing</strong> something pleasant to decrease behaviour.
+        <br><span style="font-size:0.8rem; color:var(--text-light);">Example: Taking away a phone as consequence ✗</span>
+      </div>
+    </div>
+
+    <h3>Schedules of Reinforcement</h3>
+    <div class="schedule-grid">
+      <div class="sched-card">
+        <div class="sched-title">Continuous</div>
+        Every behaviour is reinforced. Best for <b>learning new behaviours</b>. Leads to quick extinction when stopped.
+      </div>
+      <div class="sched-card">
+        <div class="sched-title">Intermittent</div>
+        Only <em>some</em> behaviours are reinforced. Best for <b>maintaining behaviour</b>. More resistant to extinction.
+      </div>
+    </div>
+
+    <p style="margin-top:0.8rem; font-size:0.88rem;"><strong>Intermittent schedules have two dimensions:</strong></p>
+    <table class="study-table" style="margin-top:0.5rem;">
+      <tr>
+        <th></th>
+        <th>Fixed (Predictable)</th>
+        <th>Variable (Unpredictable)</th>
+      </tr>
+      <tr>
+        <td><strong>Ratio</strong><br><span style="font-size:0.78rem; font-style:italic;">Based on number of responses</span></td>
+        <td>Fixed Ratio — reinforced after set number of responses (e.g. every 5th response)</td>
+        <td>Variable Ratio — reinforced after an unpredictable number of responses (e.g. slot machines) — most resistant to extinction</td>
+      </tr>
+      <tr>
+        <td><strong>Interval</strong><br><span style="font-size:0.78rem; font-style:italic;">Based on time</span></td>
+        <td>Fixed Interval — reinforced after a set time period (e.g. weekly paycheck)</td>
+        <td>Variable Interval — reinforced after an unpredictable time period (e.g. random praise)</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- THORNDIKE -->
+  <div class="section-card" id="thorndike">
+    <div class="section-header">
+      <div class="section-icon icon-sage">🐱</div>
+      <h2 class="section-title">Law of Effect — Thorndike (1898)</h2>
+    </div>
+    <div class="def-box">
+      Behaviours followed by <strong>satisfying consequences</strong> are more likely to be repeated; behaviours followed by unsatisfying consequences are less likely to be repeated.
+    </div>
+
+    <div class="study-study">
+      <div class="study-name">Study Details</div>
+      <table class="study-table">
+        <tr><th>Aim</th><td>To investigate how consequences influence behaviour in cats</td></tr>
+        <tr><th>Participants</th><td>13 cats</td></tr>
+        <tr><th>Apparatus</th><td>Puzzle box</td></tr>
+        <tr><th>IV</th><td>Consequence (food reward)</td></tr>
+        <tr><th>DV</th><td>Time taken to escape</td></tr>
+        <tr><th>Setting</th><td>Controlled experiment in a laboratory</td></tr>
+      </table>
+    </div>
+
+    <h3>Method</h3>
+    <ul class="notes">
+      <li>Cats placed in a box — trial and error to escape</li>
+      <li>Correct behaviour (lever press) → door opens</li>
+      <li>Food provided as reinforcement</li>
+      <li>Repeated many times with different cats and puzzle boxes</li>
+    </ul>
+
+    <h3>Key Findings</h3>
+    <ul class="notes">
+      <li>Cats initially escaped through trial and error</li>
+      <li>Over time, escapes became faster</li>
+      <li>Ineffective behaviours decreased</li>
+      <li>Correct response strengthened by reinforcement</li>
+      <li>Demonstrates <b>learning through consequences</b></li>
+    </ul>
+
+    <div class="sl-grid" style="margin-top:1rem;">
+      <div class="sl-box strength">
+        <div class="sl-label">Contributions</div>
+        <ul>
+          <li>Foundation of operant conditioning</li>
+          <li>Introduced the Law of Effect</li>
+          <li>Demonstrated learning through consequence</li>
+        </ul>
+      </div>
+      <div class="sl-box limitation">
+        <div class="sl-label">Limitations</div>
+        <ul>
+          <li>Animal study → limited generalisability to humans</li>
+          <li>Simplistic view of learning</li>
+          <li>Artificial setting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKINNER BOX -->
+  <div class="section-card" id="skinner">
+    <div class="section-header">
+      <div class="section-icon icon-sage">🐀</div>
+      <h2 class="section-title">Skinner Box (Skinner, 1938)</h2>
+    </div>
+    <div class="def-box">
+      Skinner's famous apparatus used to study the effects of reinforcement schedules on behaviour in a highly controlled environment.
+    </div>
+
+    <div class="study-study">
+      <div class="study-name">Study Details</div>
+      <table class="study-table">
+        <tr><th>Aim</th><td>To investigate how behaviour is influenced by consequences and reinforcement schedules</td></tr>
+        <tr><th>Participants</th><td>Rats or pigeons</td></tr>
+        <tr><th>Apparatus</th><td>Skinner box</td></tr>
+        <tr><th>IV</th><td>Type/timing of reinforcement</td></tr>
+        <tr><th>DV</th><td>Frequency of behaviour</td></tr>
+        <tr><th>Setting</th><td>Highly controlled experimental laboratory</td></tr>
+      </table>
+    </div>
+
+    <h3>Procedure</h3>
+    <ul class="notes">
+      <li>Animal placed in Skinner box</li>
+      <li>Behaviour (lever press) results in food reward</li>
+      <li>Tested on <b>Continuous</b> and <b>Intermittent</b> reinforcement schedules</li>
+      <li>Behaviour recorded over time</li>
+    </ul>
+
+    <h3>Key Findings</h3>
+    <ul class="notes">
+      <li>Behaviour followed by reinforcement increased</li>
+      <li>Animals repeated rewarded behaviour</li>
+      <li>Intermittent reinforcement produced <b>greater resistance to extinction</b></li>
+    </ul>
+
+    <div class="sl-grid" style="margin-top:1rem;">
+      <div class="sl-box strength">
+        <div class="sl-label">Contributions</div>
+        <ul>
+          <li>Provided strong evidence for operant conditioning</li>
+          <li>Demonstrated role of reinforcement in shaping behaviour</li>
+          <li>Introduced reinforcement schedules</li>
+          <li>Influenced behaviour modification techniques</li>
+        </ul>
+      </div>
+      <div class="sl-box limitation">
+        <div class="sl-label">Limitations</div>
+        <ul>
+          <li>Animal study → limited generalisability to humans</li>
+          <li>Artificial setting → lacks ecological validity</li>
+          <li>Ethical concerns regarding treatment of animals</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOCIAL LEARNING THEORY -->
+  <div class="section-card" id="slt">
+    <div class="section-header">
+      <div class="section-icon icon-sky">👁️</div>
+      <h2 class="section-title">Social Learning Theory — Bandura (1977)</h2>
+    </div>
+    <div class="def-box">
+      Learning occurs by <strong>observing the behaviour of others</strong> and the consequences of that behaviour. It bridges behaviourism and cognitive psychology — does not require direct reinforcement.
+    </div>
+
+    <h3>Key Roles</h3>
+    <div class="two-col">
+      <div class="mini-card">
+        <div class="label label-blue">Model</div>
+        The person who sets an example for others to imitate. Similarity, attractiveness, and relevance affect influence.
+      </div>
+      <div class="mini-card">
+        <div class="label label-blue">Learner</div>
+        The person observing the model. They must pay attention, remember, be able to reproduce, and be motivated.
+      </div>
+    </div>
+
+    <h3>Four Cognitive Processes of Observational Learning</h3>
+    <p style="font-size:0.85rem; color:var(--text-light); margin-bottom:0.6rem;">Observational learning doesn't occur automatically — these cognitive processes are required:</p>
+    <div class="slt-steps">
+      <div class="slt-step">
+        <div class="slt-icon">👀</div>
+        <div>
+          <strong>1. Attention</strong>
+          <span>Noticing the behaviour. Influenced by similarity, attractiveness, and relevance of the model.</span>
+        </div>
+      </div>
+      <div class="slt-step">
+        <div class="slt-icon">🧠</div>
+        <div>
+          <strong>2. Retention</strong>
+          <span>Remembering the behaviour — forming a mental representation.</span>
+        </div>
+      </div>
+      <div class="slt-step">
+        <div class="slt-icon">🤸</div>
+        <div>
+          <strong>3. Reproduction</strong>
+          <span>Ability to physically and cognitively perform the behaviour.</span>
+        </div>
+      </div>
+      <div class="slt-step">
+        <div class="slt-icon">💡</div>
+        <div>
+          <strong>4. Motivation</strong>
+          <span>Desire to imitate the behaviour — based on expected reward.</span>
+        </div>
+      </div>
+    </div>
+
+    <h3>Vicarious Reinforcement</h3>
+    <div class="def-box" style="border-left-color:var(--sky);">
+      Learning by <strong>observing the consequences</strong> of another person's behaviour.
+      <br>• If <b>rewarded</b> → more likely to imitate
+      <br>• If <b>punished</b> → less likely to imitate
+    </div>
+
+    <div class="sl-grid">
+      <div class="sl-box strength">
+        <div class="sl-label">Strengths</div>
+        <ul>
+          <li>Supported by research (Bobo doll study)</li>
+          <li>Explains learning without direct experience</li>
+          <li>Accounts for social and cultural transmission</li>
+        </ul>
+      </div>
+      <div class="sl-box limitation">
+        <div class="sl-label">Limitations</div>
+        <ul>
+          <li>Ignores biological influences (genes/hormones)</li>
+          <li>Too simplistic — doesn't fully explain learning</li>
+          <li>Lab studies may lack ecological validity</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOBO DOLL -->
+  <div class="section-card" id="bobo">
+    <div class="section-header">
+      <div class="section-icon icon-sky">🎭</div>
+      <h2 class="section-title">Bobo Doll Study — Bandura, Ross & Ross (1961)</h2>
+    </div>
+    <div class="study-study">
+      <div class="study-name">Study Details</div>
+      <table class="study-table">
+        <tr><th>Aim</th><td>To investigate whether children who observe an adult behaving aggressively will imitate that behaviour</td></tr>
+        <tr><th>Sampling</th><td>Convenience sampling</td></tr>
+        <tr><th>Design</th><td>Matched participant design</td></tr>
+        <tr><th>IV</th><td>Type of model (aggressive / non-aggressive / control)</td></tr>
+        <tr><th>DV</th><td>Level of aggression displayed</td></tr>
+      </table>
+    </div>
+
+    <h3>Procedure</h3>
+    <div class="stages">
+      <div class="stage">
+        <div class="stage-num">1</div>
+        <div>
+          <strong>Stage 1 — Modelling</strong> Child observes adult model.
+          <br>• <em>Aggressive condition:</em> Adult hits and kicks Bobo doll, verbal aggression
+          <br>• <em>Non-aggressive condition:</em> Calm play
+          <br>• <em>Control condition:</em> No model
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">2</div>
+        <div>
+          <strong>Stage 2 — Arousal</strong> Child taken to room with attractive toys → toys removed → frustration induced → motivates child to act.
+        </div>
+      </div>
+      <div class="stage">
+        <div class="stage-num">3</div>
+        <div>
+          <strong>Stage 3 — Test</strong> Child placed in room with Bobo doll and toys. Observed through one-way mirror; behaviour recorded every 5 seconds.
+        </div>
+      </div>
+    </div>
+
+    <h3>Key Findings</h3>
+    <ul class="notes">
+      <li>Children exposed to aggressive model showed more aggression</li>
+      <li>Boys showed more physical aggression</li>
+      <li>Same-sex models were more influential</li>
+    </ul>
+
+    <h3>Demonstration of SLT Processes</h3>
+    <div class="two-col">
+      <div class="mini-card"><div class="label label-blue">Attention</div>Children observed the model carefully</div>
+      <div class="mini-card"><div class="label label-blue">Retention</div>Children stored the behaviour in memory</div>
+      <div class="mini-card"><div class="label label-blue">Reproduction</div>Children were able to copy the actions</div>
+      <div class="mini-card"><div class="label label-blue">Motivation</div>Children were motivated by observed consequences</div>
+    </div>
+
+    <div class="sl-grid" style="margin-top:1rem;">
+      <div class="sl-box strength">
+        <div class="sl-label">Strengths</div>
+        <ul>
+          <li>Controlled experiment → high internal validity</li>
+          <li>Standardised procedure</li>
+          <li>Empirical support for SLT</li>
+        </ul>
+      </div>
+      <div class="sl-box limitation">
+        <div class="sl-label">Limitations</div>
+        <ul>
+          <li>Low ecological validity (lab setting)</li>
+          <li>Ethical concerns — exposure to aggression</li>
+          <li>Limited generalisability (children only)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATIONS -->
+  <div class="section-card" id="applications">
+    <div class="section-header">
+      <div class="section-icon icon-sky">🏥</div>
+      <h2 class="section-title">Applications in Behaviour Modification</h2>
+    </div>
+
+    <div class="app-box">
+      <h3>Systematic Desensitisation (for Phobias)</h3>
+      <p>Based on <b>classical conditioning</b> — the conditioned fear response is replaced by a relaxation response.</p>
+      <div class="stages" style="margin-top:0.8rem;">
+        <div class="stage">
+          <div class="stage-num">1</div>
+          <div><strong>Anxiety Hierarchy</strong> — Patient and therapist create a hierarchy from least to most feared stimulus</div>
+        </div>
+        <div class="stage">
+          <div class="stage-num">2</div>
+          <div><strong>Relaxation Training</strong> — Patient learns relaxation techniques (deep breathing, progressive muscle relaxation)</div>
+        </div>
+        <div class="stage">
+          <div class="stage-num">3</div>
+          <div><strong>Gradual Exposure</strong> — Starting from the least feared stimulus, patient is exposed while relaxed. Gradually works up the hierarchy (counter-conditioning)</div>
+        </div>
+      </div>
+      <div class="sl-grid" style="margin-top:0.8rem;">
+        <div class="sl-box strength">
+          <div class="sl-label">Strengths</div>
+          <ul><li>Evidence-based, effective for specific phobias</li><li>Non-invasive, no drugs needed</li><li>Patient has control over pace</li></ul>
+        </div>
+        <div class="sl-box limitation">
+          <div class="sl-label">Limitations</div>
+          <ul><li>Time-consuming process</li><li>May not address underlying causes</li><li>Requires patient cooperation</li></ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="app-box" style="margin-top:1rem; background:linear-gradient(135deg,#d4e9d6,#e8f4ea); border-color:#a8d4ab;">
+      <h3 style="color:#2a6030;">Token Economies</h3>
+      <p>Based on <b>operant conditioning</b> — desired behaviours are reinforced using tokens that can be exchanged for rewards.</p>
+      <ul class="notes" style="margin-top:0.6rem;">
+        <li>Tokens act as <b>secondary reinforcers</b> (conditioned reinforcers)</li>
+        <li>Accumulated tokens exchanged for primary reinforcers (food, privileges, etc.)</li>
+        <li>Used in: psychiatric wards, prisons, schools, special education</li>
+      </ul>
+      <div class="flow" style="margin-top:0.8rem;">
+        <div class="flow-box" style="background:#d4e9d6; border-color:#7a9e7e;">Desired<br>Behaviour</div>
+        <div class="arrow">→</div>
+        <div class="flow-box" style="background:#b8d9bc; border-color:#7a9e7e;">Token<br>Given</div>
+        <div class="arrow">→</div>
+        <div class="flow-box" style="background:#9acc9f; border-color:#7a9e7e; color:#fff;">Token<br>Exchanged</div>
+        <div class="arrow">→</div>
+        <div class="flow-box green">Reward<br>Received</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- KEY TERMS GLOSSARY -->
+  <div class="section-card" id="keyterms">
+    <div class="section-header">
+      <div class="section-icon icon-amber">📝</div>
+      <h2 class="section-title">Key Terms Glossary</h2>
+    </div>
+    <div class="key-terms">
+      <div class="term"><div class="t-name">Learning</div><div class="t-def">Relatively permanent change in behaviour due to experience</div></div>
+      <div class="term"><div class="t-name">UCS</div><div class="t-def">Unconditioned Stimulus — naturally produces a response</div></div>
+      <div class="term"><div class="t-name">UCR</div><div class="t-def">Unconditioned Response — automatic reflex to UCS</div></div>
+      <div class="term"><div class="t-name">NS</div><div class="t-def">Neutral Stimulus — initially produces no response</div></div>
+      <div class="term"><div class="t-name">CS</div><div class="t-def">Conditioned Stimulus — previously NS, now triggers CR</div></div>
+      <div class="term"><div class="t-name">CR</div><div class="t-def">Conditioned Response — the learned response</div></div>
+      <div class="term"><div class="t-name">Acquisition</div><div class="t-def">Gradual development of the conditioned response</div></div>
+      <div class="term"><div class="t-name">Extinction</div><div class="t-def">CR weakens when CS presented without UCS</div></div>
+      <div class="term"><div class="t-name">Generalisation</div><div class="t-def">Responding to stimuli similar to the CS</div></div>
+      <div class="term"><div class="t-name">Discrimination</div><div class="t-def">Responding only to the CS, not similar stimuli</div></div>
+      <div class="term"><div class="t-name">Spontaneous Recovery</div><div class="t-def">Extinguished CR reappears after a rest period</div></div>
+      <div class="term"><div class="t-name">Reinforcement</div><div class="t-def">Consequence that increases likelihood of behaviour</div></div>
+      <div class="term"><div class="t-name">Punishment</div><div class="t-def">Consequence that decreases likelihood of behaviour</div></div>
+      <div class="term"><div class="t-name">Positive</div><div class="t-def">Adding a stimulus (pleasant or unpleasant)</div></div>
+      <div class="term"><div class="t-name">Negative</div><div class="t-def">Removing a stimulus (unpleasant or pleasant)</div></div>
+      <div class="term"><div class="t-name">Modelling</div><div class="t-def">Observing and imitating another's behaviour</div></div>
+      <div class="term"><div class="t-name">Vicarious Reinforcement</div><div class="t-def">Learning from observing consequences of others</div></div>
+      <div class="term"><div class="t-name">Law of Effect</div><div class="t-def">Behaviours with satisfying outcomes are strengthened</div></div>
+      <div class="term"><div class="t-name">Token Economy</div><div class="t-def">Tokens used as secondary reinforcers exchangeable for rewards</div></div>
+      <div class="term"><div class="t-name">Systematic Desensitisation</div><div class="t-def">Phobia treatment via gradual exposure + relaxation</div></div>
+    </div>
+  </div>
+
+  <footer>
+    Psychology · Learning Theories Study Guide · Good luck with your studies! 🌿
+  </footer>
+
+</div>
+</body>
+</html>
